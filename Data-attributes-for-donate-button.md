@@ -1,6 +1,4 @@
-#Data attributes for donate button
-
-All data-attributes are optional.
+_All data-attributes are optional_
 
 ###Appearance
 
