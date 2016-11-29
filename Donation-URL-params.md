@@ -4,7 +4,7 @@ URL params (short for parameter) are a way of sending additional information via
 
 The CommitChange donation page uses URL params to set things like custom amounts and campaign IDs.
 
-### What URL params do the CommitChange donation page support?
+### What URL params do the CommitChange donation page accept?
 
 | param | value | example | what it does |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ The CommitChange donation page uses URL params to set things like custom amounts
 | designation | text | designation=Fall Fundraiser | associates the donation with the designation |
 | designation_desc | text | designation_desc=Help keep a family fed this fall  | shows a description of the designation |
 | multiple_designations | comma separated text | multiple_designations=Fall Fundraiser, Winter Fundraiser | shows a dropdown to let donors choose from multiple designations |
+
 
 
 
