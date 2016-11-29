@@ -1,7 +1,6 @@
 _All data-attributes are optional_
 
 ###Appearance
-
 - `data-fixed` button is fixed to bottom right of screen
 - `data-embedded` the donate form is embedded on page
 - `data-custom` up to the user to add text/content/styles to the anchor tag
@@ -30,3 +29,7 @@ _All data-attributes are optional_
 
 ###Thank you page
 - `data-redirect='https://www.youtube.com/watch?v=pk8dy4NIzBU'` page that donors will be redirected to after the donation process
+
+###Campaigns
+- `data-campaign-id='123'` associates donation with campaign
+- `data-gift-option-id='123'` associates donation with gift option
