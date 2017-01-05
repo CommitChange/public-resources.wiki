@@ -33,3 +33,7 @@ _All data-attributes are optional_
 ###Campaigns
 - `data-campaign-id='123'` associates donation with campaign
 - `data-gift-option-id='123'` associates donation with gift option
+
+###Custom fields
+- `data-custom-fields='Shirt size, Company name, '` adds inputs for custom fields on the supporter step
+
